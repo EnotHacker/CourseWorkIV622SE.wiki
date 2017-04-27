@@ -1,1 +1,1 @@
-Normas?
+TA SHO ESCHO NEGNO TO!?
